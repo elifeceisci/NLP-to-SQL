@@ -1,5 +1,9 @@
 # NLP-to-SQL
+
+
 ​📝 Project Summary
+
+
 ​NLP to SQL Engine is an intelligent database assistant that bridges the gap between non-technical users and structured relational data. By leveraging state-of-the-art Natural Language Processing (NLP) and Machine Learning models, it allows anyone—including managers, analysts, and operators—to query databases using everyday natural language without writing a single line of code.
 ​The application takes a natural language prompt (e.g., "En yüksek fiyatlı siparişleri listele"), converts it into a secure, executable SQL statement via deep learning text embeddings, validates the linguistic patterns with an integrated machine learning model to provide a dynamic reliability/confidence score, and finally executes the query to return clean, easily understandable tabular insights on a responsive frontend dashboard.
 ​🌟 Key Features
